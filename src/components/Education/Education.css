@@ -1,0 +1,85 @@
+.education-section {
+  padding-top: 0;
+}
+
+.education-card {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 26px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: linear-gradient(105deg, rgba(249, 115, 22, 0.065), rgba(255, 255, 255, 0.02) 46%);
+}
+
+.education-icon {
+  width: 48px;
+  height: 48px;
+  flex: 0 0 auto;
+  display: grid;
+  place-items: center;
+  border: 1px solid rgba(249, 115, 22, 0.3);
+  border-radius: 13px;
+  background: rgba(249, 115, 22, 0.1);
+  color: #ff9f5b;
+}
+
+.education-copy {
+  flex: 1;
+}
+
+.education-copy .eyebrow {
+  font-size: 8px;
+}
+
+.education-copy h2 {
+  margin: 9px 0 5px;
+  color: #f3ece6;
+  font: 650 19px var(--display);
+  letter-spacing: -0.5px;
+}
+
+.education-copy h2 span {
+  color: #b7aaa0;
+  font-weight: 500;
+}
+
+.education-copy > p:last-child {
+  margin: 0;
+  color: #a69c94;
+  font-size: 11px;
+}
+
+.education-copy > p:last-child i {
+  padding-inline: 5px;
+  color: var(--orange);
+  font-style: normal;
+}
+
+.education-date {
+  color: #b9a99d;
+  font: 9px var(--mono);
+  letter-spacing: 0.3px;
+  white-space: nowrap;
+}
+
+@media (max-width: 600px) {
+  .education-card {
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 20px;
+  }
+
+  .education-copy {
+    min-width: calc(100% - 66px);
+  }
+
+  .education-copy h2 {
+    font-size: 16px;
+  }
+
+  .education-date {
+    margin-left: 63px;
+  }
+}
