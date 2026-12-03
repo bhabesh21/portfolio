@@ -53,6 +53,22 @@ export const experiencePoints = [
 export const projects = [
   {
     number: '01',
+    name: 'GymDesk',
+    kind: 'Gym management SaaS',
+    summary: 'A gym management platform for Indian gyms, covering members, QR attendance, UPI renewals and automated WhatsApp reminders.',
+    accent: 'gymdesk',
+    mark: 'GYMDESK',
+    url: 'https://gymdesk.krivyom.com/',
+    stack: ['Flutter', 'Firebase', 'QR Attendance', 'UPI', 'WhatsApp API'],
+    features: [
+      'Member management with digital profiles and renewals.',
+      'QR-based gym check-in and attendance tracking.',
+      'UPI renewal workflows and payment tracking.',
+      'Automated WhatsApp reminders and a free gym website.',
+    ],
+  },
+  {
+    number: '02',
     name: 'Customer Relationship Management (CRM)',
     kind: 'Full-stack web application',
     summary: 'A comprehensive CRM platform covering the sales pipeline, customer operations and automated billing workflows.',
@@ -67,7 +83,7 @@ export const projects = [
     ],
   },
   {
-    number: '02',
+    number: '03',
     name: 'Human Resource Management (HRM)',
     kind: 'Full-stack web application',
     summary: 'An HR platform for staff operations, role permissions, attendance and leave approval workflows.',
@@ -81,7 +97,7 @@ export const projects = [
     ],
   },
   {
-    number: '03',
+    number: '04',
     name: 'Invorail — Invoice Management System',
     kind: 'Full-stack invoice platform',
     summary: 'A complete invoice management system with full-stack ownership, built as part of a two-member team.',
@@ -95,7 +111,7 @@ export const projects = [
     ],
   },
   {
-    number: '04',
+    number: '05',
     name: 'Online Food Ordering System',
     kind: 'Full-stack web application',
     summary: 'A food-ordering experience for discovering restaurants, placing orders and following live order progress.',

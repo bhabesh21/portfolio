@@ -1,9 +1,10 @@
 import { useState } from 'react'
-import { ArrowUpRight, ChevronDown, Code2, LayoutDashboard, Users, Utensils, Wallet } from 'lucide-react'
+import { ArrowUpRight, ChevronDown, Code2, Dumbbell, LayoutDashboard, Users, Utensils, Wallet } from 'lucide-react'
 import { projects } from '../../data/portfolio.js'
 import './Projects.css'
 
 const previewIcons = {
+  gymdesk: Dumbbell,
   crm: LayoutDashboard,
   hrm: Users,
   invorail: Wallet,
@@ -55,6 +56,11 @@ function ProjectCard({ project }) {
         <button className="project-details-button" type="button" aria-expanded={expanded} onClick={() => setExpanded((open) => !open)}>
           {expanded ? 'Hide details' : 'View details'} <ChevronDown size={15} className={expanded ? 'is-rotated' : ''} />
         </button>
+        {project.url && (
+          <a className="project-live-link" href={project.url} target="_blank" rel="noreferrer">
+            Visit live project <ArrowUpRight size={15} />
+          </a>
+        )}
       </div>
     </article>
   )
