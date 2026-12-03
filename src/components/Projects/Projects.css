@@ -50,14 +50,19 @@
     #11131f;
 }
 
-.preview-gymdesk .mock-mark {
-  background: rgba(99, 102, 241, 0.24);
-  color: #a5b4fc;
+.project-preview-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
 }
 
-.preview-gymdesk .mock-title i,
-.preview-gymdesk .mock-chart i:nth-child(6) {
-  background: #6366f1;
+.preview-gymdesk .preview-code {
+  padding: 6px 8px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 5px;
+  background: rgba(17, 19, 31, 0.8);
+  color: #e5e7eb;
 }
 
 .mock-browser {

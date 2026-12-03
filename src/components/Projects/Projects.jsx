@@ -12,6 +12,15 @@ const previewIcons = {
 }
 
 function ProductPreview({ project }) {
+  if (project.image) {
+    return (
+      <div className={`product-preview preview-${project.accent}`}>
+        <img className="project-preview-image" src={project.image} alt={`${project.name} dashboard`} />
+        <span className="preview-code"><Code2 size={13} /> LIVE PRODUCT</span>
+      </div>
+    )
+  }
+
   const Icon = previewIcons[project.accent]
   return (
     <div className={`product-preview preview-${project.accent}`} aria-label={`${project.name} visual preview`}>

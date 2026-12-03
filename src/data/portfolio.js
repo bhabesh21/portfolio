@@ -59,6 +59,7 @@ export const projects = [
     accent: 'gymdesk',
     mark: 'GYMDESK',
     url: 'https://gymdesk.krivyom.com/',
+    image: '/gymdesk-dashboard.png',
     stack: ['Flutter', 'Firebase', 'QR Attendance', 'UPI', 'WhatsApp API'],
     features: [
       'Member management with digital profiles and renewals.',
